@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Privacy Policy — GoldenCalc</title>
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; line-height: 1.6; color: #111; background: #f9fafb; padding: 24px; }
+    .container { max-width: 900px; margin: 0 auto; background: #fff; padding: 28px; border-radius: 10px; box-shadow: 0 4px 18px rgba(0,0,0,0.05); }
+    h1,h2,h3 { color: #0f172a; margin-top: 1.2em; }
+    p { margin: 0.6em 0; }
+    ul { margin: 0.4em 0 0.8em 1.2em; }
+    a { color: #0b72ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer { margin-top: 1.4em; border-top: 1px solid #e2e8f0; padding-top: 14px; color: #475569; font-size: 0.95em; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Privacy Policy</h1>
+    <p><strong>Effective Date:</strong> October 7, 2025</p>
+
+    <p><strong>GoldenCalc</strong> is developed by RDroid. This app is provided at no cost and is intended for use "as is". This page informs users about our policies regarding the collection, use, and disclosure of information when someone uses our Service.</p>
+
+    <h2>1. Information Collection and Use</h2>
+    <p>GoldenCalc performs calculations and conversions locally on your device and does not directly collect personal information such as name, email, contacts, or precise location.</p>
+    <p><strong>However, because the app displays Google AdMob advertisements, certain information may be collected and processed by Google and its advertising partners.</strong> This data is used to deliver and personalize ads, measure ad performance, and provide analytics. Examples of data that may be collected include:</p>
+    <ul>
+      <li>Advertising identifiers (e.g., Google Advertising ID) and device identifiers.</li>
+      <li>Device information (model, OS version, device settings).</li>
+      <li>IP address and approximate location derived from IP (country/region).</li>
+      <li>App usage data and interaction with ads (which ads were shown, viewed, or clicked).</li>
+      <li>Cookies or similar technologies for ad personalization and measurement.</li>
+    </ul>
+    <p>For more information, please review Google’s AdMob Privacy Policy: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">https://policies.google.com/technologies/ads</a></p>
+
+    <h2>2. Log Data</h2>
+    <p>In case of an app error, crash, or unexpected behavior, we may receive non-identifying log information such as your device model, operating system version, app version, and crash details (for example, via Android crash reports or Play Console analytics). This information is collected <strong>solely to diagnose problems and improve app stability</strong>.</p>
+    <p>Additionally, <strong>third-party services such as Google AdMob</strong> may automatically collect diagnostic, performance, and analytics data (for example, how ads are loaded, viewed, or clicked). These reports do not contain any personally identifiable information.</p>
+
+    <h2>3. Cookies and Local Storage</h2>
+    <p>GoldenCalc does not intentionally set cookies itself, but AdMob and other third-party ad providers may use cookies, SDK storage, or similar technologies to deliver and measure ads.</p>
+
+    <h2>4. How We Use Collected Information</h2>
+    <p>We do not use any personal data for our own purposes other than operating the app. Data collected by AdMob and other third parties is used by those parties for advertising, analytics, and measurement as described in their own privacy policies.</p>
+
+    <h2>5. Data Sharing</h2>
+    <p>We do not sell or trade personal information. However, ad networks and analytics providers (including Google AdMob) may process data for ad delivery and analytics under their own terms and privacy policies.</p>
+
+    <h2>6. Security</h2>
+    <p>We take reasonable steps to protect data within our control, but please note that no method of data transmission or storage is completely secure.</p>
+
+    <h2>7. Children’s Privacy</h2>
+    <p>This app is not directed toward children under the age of 13. We do not knowingly collect personal information from children.</p>
+
+    <h2>8. Changes to This Privacy Policy</h2>
+    <p>This policy may be updated periodically. You are advised to review this page regularly for any changes. Updates will be effective immediately after they are posted on this page.</p>
+
+    <h2>9. Contact Us</h2>
+    <p>If you have any questions or concerns about this Privacy Policy, please contact us:</p>
+    <p><strong>Developer:</strong> RDroid<br>
+       <strong>Email:</strong> <a href="mailto:rdroidapps096@gmail.com">rdroidapps096@gmail.com</a><br>
+       <strong>App:</strong> GoldenCalc</p>
+
+    <div class="footer">
+      <p>Last updated: October 7, 2025</p>
+    </div>
+  </div>
+</body>
+</html>
